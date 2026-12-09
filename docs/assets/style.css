@@ -558,3 +558,6 @@ hr {
   text-align: right
 }
 
+.hidden{
+  display: none
+}
