@@ -33,7 +33,7 @@ jobs:
         run: node --no-warnings --experimental-vm-modules node_modules/jest/bin/jest.js --coverage
 
       - name: Upload results to Codecov
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
