@@ -14,6 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.6] - 2026-12-09T11:00:09Z
+### Added
+ - Hidden class for docs
+
+### Fixed
+ - Security audit jest dependencies
+
 ## [2.0.5] - 2026-11-24T16:34:23Z
 ### Added
 - for action fetch use data-on as a shortcut for data-on-[before | error | fail | response | success]- basic docs for AI agents
