@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 ## [Unreleased]
+### Changed
+- Update workflow: publish, codecov-action updated to v7
+- Update workflow: scorecard, codeql-action updated to v4
 
 ## [2.0.6] - 2026-12-09T11:00:09Z
 ### Added
